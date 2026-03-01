@@ -1,17 +1,14 @@
+# MyMovement.Space
+<a href="https://mymovement.space">
 <p align="center">
   <img src="https://raw.githubusercontent.com/MyMovement-Space/.github/main/profile/feature-graphic.png" alt="MyMovement.Space — your life companion for strength & mobility" width="100%" />
 </p>
-
-<h1 align="center">MyMovement.Space</h1>
+</a>
 
 <p align="center">
   <strong>Your life companion for strength & mobility.</strong><br/>
   Video-guided programs with voice narration, muscle mapping, and multi-level logging.<br/>
   From mobility foundations to elite performance.
-</p>
-
-<p align="center">
-  <a href="https://mymovement.space">🌐 mymovement.space</a>
 </p>
 
 ---
